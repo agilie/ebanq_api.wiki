@@ -1,5 +1,8 @@
-
 ```
+client = EbanqApi::Client.new
+client.profile.show(1)
+
+#response
 { 
    "uid":1,
    "name":"John",
