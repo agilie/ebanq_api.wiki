@@ -4,6 +4,8 @@
 client = EbanqApi::Client.new
 ```
 
+Some examples:
+
 ### Retrieve an account  
 **id (required)** - The ID of the account to retrieve.   
 **options** - hash of options for request, e.g. {perpage: 2, page: 1, sort: 'date'}
