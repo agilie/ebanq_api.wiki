@@ -4,6 +4,8 @@
 client = EbanqApi::Client.new
 ```
 
+Some examples:
+
 ### Load specific system settings (currencies)
 
 ```
